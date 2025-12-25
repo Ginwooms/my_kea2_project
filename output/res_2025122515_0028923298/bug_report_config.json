@@ -1,0 +1,12 @@
+{
+    "driverName": "d",
+    "packageNames": [
+        "it.feio.android.omninotes.alpha"
+    ],
+    "take_screenshots": false,
+    "pre_failure_screenshots": 0,
+    "post_failure_screenshots": 0,
+    "device_output_root": "/sdcard",
+    "log_stamp": "2025122515_0028923298",
+    "test_time": "2025-12-25 15:00:29"
+}
